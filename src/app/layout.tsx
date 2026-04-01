@@ -6,7 +6,7 @@ import CursorGlow from "@/components/CursorGlow";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://azazasfaliyasa.vercel.app"),
+  metadataBase: new URL("https://new-portfolio-azaz.vercel.app"),
 
   title: {
     default: "Azaz Asfali Yasa | DevSecOps & Cloud Engineer",
